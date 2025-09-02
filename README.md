@@ -1,12 +1,61 @@
-# React + Vite
+# MsFlix - Plataforma de Vídeos Educativos
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Uma aplicação React moderna com design responsivo e menu mobile para exibição de vídeos educativos organizados por categorias.
 
-Currently, two official plugins are available:
+## 🚀 Funcionalidades
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Design Responsivo**: Adapta-se perfeitamente a diferentes tamanhos de tela
+- **Menu Mobile**: Hambúrguer animado com navegação suave
+- **Categorias**: Vídeos organizados por temas (Geografia, Astronomia, etc.)
+- **Cards Interativos**: Hover effects e links para YouTube
+- **Banner Dinâmico**: Imagens de fundo responsivas
 
-## Expanding the ESLint configuration
+## 🛠️ Tecnologias
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React 18** com Vite
+- **CSS Modules** para estilização
+- **Responsive Design** com Media Queries
+- **GitHub Pages** para deploy automático
+
+## 📱 Responsividade
+
+- **Desktop**: Menu horizontal completo
+- **Tablet**: Layout adaptado
+- **Mobile**: Menu hambúrguer com animações
+
+## 🎯 Categorias Disponíveis
+
+- Geografia
+- Como fazer e usar
+- Astronomia e Geografia
+- Climatologia, Meteorologia, Vegetação
+- Geologia e Hidrografia
+
+## 🚀 Deploy
+
+O projeto está configurado para deploy automático no GitHub Pages:
+- **Repositório**: [carmelo3039/msflix](https://github.com/carmelo3039/msflix)
+- **Site**: [carmelo3039.github.io/msflix](https://carmelo3039.github.io/msflix)
+
+## 📦 Instalação
+
+```bash
+npm install
+npm run dev
+```
+
+## 🎨 Estrutura do Projeto
+
+```
+src/
+├── Components/
+│   ├── Banner/          # Banner principal
+│   ├── Card/            # Cards de vídeos
+│   ├── Category/        # Seções de categorias
+│   ├── Container/       # Container principal
+│   ├── Footer/          # Rodapé
+│   └── Header/          # Cabeçalho com menu mobile
+├── JSON/
+│   └── videos.json      # Dados dos vídeos
+└── App.jsx              # Componente principal
+```
