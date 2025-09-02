@@ -1,0 +1,149 @@
+.header
+{
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 68px;
+  background-color: #000;
+  border-bottom: 2px solid #f44336;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  color: white;
+}
+
+.header span
+{
+  font-size: 2rem;
+  font-weight: bold;
+  color: #b71c11;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  z-index: 1001;
+}
+
+.header nav
+{
+  display: flex;
+  gap: 1rem;
+}
+
+.header nav a
+{
+  color: white;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+  font-size: 1.125rem;
+}
+
+.header nav a:hover
+{
+  background-color: #333;
+}
+
+/* Botão Hambúrguer Mobile */
+.menuToggle
+{
+  display: none;
+  flex-direction: column;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+  z-index: 1001;
+}
+
+.hamburger
+{
+  width: 25px;
+  height: 3px;
+  background-color: white;
+  margin: 3px 0;
+  transition: 0.3s;
+  border-radius: 2px;
+}
+
+/* Menu Mobile */
+.mobileNav
+{
+  display: none;
+  position: fixed;
+  top: 68px;
+  left: 0;
+  width: 100%;
+  background-color: #000;
+  border-bottom: 2px solid #f44336;
+  flex-direction: column;
+  padding: 1rem;
+  transform: translateY(-100%);
+  transition: transform 0.3s ease;
+  z-index: 1000;
+}
+
+.mobileNavOpen
+{
+  transform: translateY(0);
+}
+
+/* Animação do hambúrguer quando ativo */
+.menuToggle.active .hamburger:nth-child(1)
+{
+  transform: rotate(-45deg) translate(-5px, 6px);
+}
+
+.menuToggle.active .hamburger:nth-child(2)
+{
+  opacity: 0;
+}
+
+.menuToggle.active .hamburger:nth-child(3)
+{
+  transform: rotate(45deg) translate(-5px, -6px);
+}
+
+.mobileNav a
+{
+  color: white;
+  text-decoration: none;
+  padding: 1rem;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+  font-size: 1.125rem;
+  text-align: center;
+}
+
+.mobileNav a:hover
+{
+  background-color: #333;
+}
+
+/* Link apenas para desktop */
+.desktopOnly
+{
+  display: block;
+}
+
+/* Responsividade */
+@media (max-width: 768px)
+{
+  .nav
+  {
+    display: none;
+  }
+
+  .menuToggle
+  {
+    display: flex;
+  }
+
+  .mobileNav
+  {
+    display: flex;
+  }
+
+  .desktopOnly
+  {
+    display: none;
+  }
+}

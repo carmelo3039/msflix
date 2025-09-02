@@ -1,0 +1,41 @@
+.card
+{
+  display: flex;
+}
+
+.card img
+{
+  width: 225px;
+  border-radius: 8px;
+  transition: transform 0.2s;
+}
+
+.card:hover img
+{
+  transform: scale(1.05);
+}
+
+/* Responsividade */
+@media (max-width: 768px)
+{
+  .card img
+  {
+    width: 180px;
+  }
+}
+
+@media (max-width: 480px)
+{
+  .card img
+  {
+    width: 150px;
+  }
+}
+
+@media (max-width: 320px)
+{
+  .card img
+  {
+    width: 120px;
+  }
+}
